@@ -59,8 +59,6 @@ EOF
 echo "{self.hostname.get()}" > /etc/hostname
 echo "127.0.1.1 {self.hostname.get()}" >> /etc/hosts
 
-{autologin_script_block}
-
 systemctl enable NetworkManager >/dev/null 2>&1
 systemctl enable sddm >/dev/null 2>&1
 
