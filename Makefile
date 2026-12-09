@@ -17,11 +17,11 @@ all:
 get-zen:
 	@infernal ./get-zen.inf
 clean-zen:
-	@rm -r ./config/includes.chroot/usr/local/casata/apps/zen-browser-amd64
+	@rm -rf ./config/includes.chroot/usr/local/casata/apps/zen-browser-amd64
 
 clean:
 	@if [ "$$(id -u)" -ne 0 ]; then \
-		echo "Tienes que ejecutar 'make clean' con sudo"; \
+		echo "Tienes que ejecutar 'make distclean' con sudo"; \
 		exit 2; \
 	fi
 	@lb clean
