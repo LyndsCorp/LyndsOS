@@ -33,3 +33,11 @@ distclean:
 	fi
 	@lb clean --purge
 	@rm -r ./config/includes.chroot/usr/local/casata/apps/zen-browser-amd64/
+
+help:
+	@echo "Comandos:"
+	@echo "  all       - construye la ISO"
+	@echo "  get-zen   - descarga Zen Browser"
+	@echo "  clean-zen - borra Zen Browser"
+	@echo "  clean     - limpia la build"
+	@echo "  distclean - limpia la build y su cache"
