@@ -1,3 +1,7 @@
+VERDE  := \033[0;32m
+ROJO   := \033[0;31m
+RESET  := \033[0m
+
 all:
 	@if [ "$$(id -u)" -ne 0 ]; then \
 		echo "Tienes que ejecutar 'make' con sudo"; \
@@ -16,8 +20,10 @@ all:
 
 get-zen:
 	@infernal ./get-zen.inf
+	@echo "$(VERDE)Zen Browser instalado$(RESET)"
 clean-zen:
 	@rm -rf ./config/includes.chroot/usr/local/casata/apps/zen-browser-amd64
+	@echo "$(VERDE)Zen Browser borrado$(RESET)"
 
 clean:
 	@if [ "$$(id -u)" -ne 0 ]; then \

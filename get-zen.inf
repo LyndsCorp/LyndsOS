@@ -1,5 +1,8 @@
 #!/usr/bin/infernal
 
+scriptDir = here()
 path = "./config/includes.chroot/usr/local/casata/apps/"
 
 casata download zen-browser-amd64 --extract --path $path
+
+chmod +x $scriptDir/config/includes.chroot/usr/local/casata/apps/zen-browser-amd64/AppRun.sh
